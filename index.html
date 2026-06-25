@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>College Event Registration</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <div class="page-wrapper">
+
+    <div class="left-panel">
+      <div class="left-content">
+        <div class="badge">🎓 Annual Fest 2026</div>
+        <h1 class="event-title">TechFusion<br/><span>Summit</span></h1>
+        <p class="event-desc">Join 500+ students across branches for the biggest college tech & cultural event of the year. Workshops, hackathons, and more await you.</p>
+        <ul class="highlights">
+          <li><span class="icon">📅</span> July 14–16, 2026</li>
+          <li><span class="icon">📍</span> Main Auditorium, Block A</li>
+          <li><span class="icon">🎟️</span> Free Entry for Registered Students</li>
+        </ul>
+        <div class="deco-circle c1"></div>
+        <div class="deco-circle c2"></div>
+      </div>
+    </div>
+
+    <div class="right-panel">
+      <div class="form-card">
+        <div class="form-header">
+          <h2>Register Now</h2>
+          <p>Fill in your details to secure your spot.</p>
+        </div>
+
+        <form id="registrationForm" novalidate>
+
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="e.g. Arjun Reddy" autocomplete="off" />
+            <span class="error-msg" id="nameError">Please enter your full name.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="roll">Roll Number</label>
+            <input type="text" id="roll" placeholder="e.g. 22BCS045" autocomplete="off" />
+            <span class="error-msg" id="rollError">Please enter a valid roll number.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">College Email</label>
+            <input type="email" id="email" placeholder="e.g. arjun@college.edu" autocomplete="off" />
+            <span class="error-msg" id="emailError">Please enter a valid email address.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="branch">Branch</label>
+            <div class="select-wrapper">
+              <select id="branch">
+                <option value="">— Select your branch —</option>
+                <option value="CSE">Computer Science Engineering (CSE)</option>
+                <option value="CSE_AIML">Computer Science Engineering (AIML)</option>
+                <option value="ECE">Electronics & Communication (ECE)</option>
+                <option value="ME">Mechanical Engineering (ME)</option>
+                <option value="CE">Civil Engineering (CE)</option>
+                <option value="EEE">Electrical & Electronics (EEE)</option>
+                <option value="IT">Information Technology (IT)</option>
+                <option value="CHEM">Chemical Engineering (CHEM)</option>
+                <option value="BIO">Biotechnology (BIO)</option>
+              </select>
+              <span class="select-arrow">▾</span>
+            </div>
+            <span class="error-msg" id="branchError">Please select your branch.</span>
+          </div>
+
+          <button type="submit" id="submitBtn">
+            <span class="btn-text">Register →</span>
+            <span class="btn-loader" style="display:none;">Registering…</span>
+          </button>
+
+        </form>
+
+        
+        <div class="success-card" id="successCard">
+          <div class="success-icon">✅</div>
+          <h3>You're In!</h3>
+          <p id="successText">Registration confirmed. Check your email for the confirmation details.</p>
+          <button class="reset-btn" id="resetBtn">Register Another Student</button>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
